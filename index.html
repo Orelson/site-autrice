@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aminata Koné — Auteure ivoirienne de fiction</title>
+  <meta name="description" content="Site officiel d'Aminata Koné, auteure ivoirienne de fiction. Découvrez ses romans, son univers littéraire et contactez-la pour une interview, dédicace ou partenariat." />
+  <meta name="keywords" content="Aminata Koné, auteure ivoirienne, auteure de fiction, romans ivoiriens, littérature ivoirienne, livres fiction africains, romancière ivoirienne, littérature africaine francophone" />
+  <link rel="canonical" href="https://aminatakone.com/" />
+  <meta property="og:title" content="Aminata Koné — Auteure ivoirienne de fiction" />
+  <meta property="og:description" content="Des histoires puissantes, des émotions sincères et des personnages inoubliables." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="aminata.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVIGATION
+  ===================================================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="navbar__inner">
+      <ul class="navbar__links navbar__links--left" role="list">
+        <li><a href="#accueil" class="navbar__link" id="nav-accueil">Accueil</a></li>
+        <li><a href="#apropos" class="navbar__link" id="nav-apropos">À Propos</a></li>
+      </ul>
+
+      <a href="#accueil" class="navbar__logo" id="nav-logo" aria-label="Aminata Koné — Accueil">
+        <img src="logo-transparent.png" alt="Logo Aminata Koné — initiales AK" class="navbar__logo-img" width="250" height="197" />
+      </a>
+
+      <ul class="navbar__links navbar__links--right" role="list">
+        <li><a href="#ouvrages" class="navbar__link" id="nav-ouvrages">Ouvrages</a></li>
+        <li><a href="#contacts" class="navbar__link" id="nav-contacts">Contacts</a></li>
+      </ul>
+
+      <button class="navbar__hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu mobile" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#accueil"  class="mobile-menu__link" id="mob-accueil">Accueil</a></li>
+        <li><a href="#apropos"  class="mobile-menu__link" id="mob-apropos">À Propos</a></li>
+        <li><a href="#ouvrages" class="mobile-menu__link" id="mob-ouvrages">Ouvrages</a></li>
+        <li><a href="#contacts" class="mobile-menu__link" id="mob-contacts">Contacts</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       HERO
+  ===================================================== -->
+  <section class="hero" id="accueil" aria-label="Section d'accueil">
+    <div class="hero__deco hero__deco--top-right" aria-hidden="true">
+      <svg viewBox="0 0 260 260" fill="none"><circle cx="130" cy="130" r="128" stroke="#c8b99a" stroke-width="0.8"/><circle cx="130" cy="130" r="92" stroke="#c8b99a" stroke-width="0.5"/></svg>
+    </div>
+    <div class="hero__deco hero__deco--bottom-right" aria-hidden="true">
+      <svg viewBox="0 0 80 220" fill="none"><path d="M 80 0 Q -60 110 80 220" stroke="#c8b99a" stroke-width="0.8" fill="none"/><path d="M 80 30 Q -20 110 80 190" stroke="#c8b99a" stroke-width="0.5" fill="none"/></svg>
+    </div>
+
+    <div class="hero__image-wrapper">
+      <img src="aminata.png" alt="Aminata Koné, auteure ivoirienne de fiction, souriante, tenant un carnet" class="hero__image" width="600" height="800" loading="eager" fetchpriority="high" />
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__surtitle">AUTEURE <span class="dot">.</span> FICTION <span class="dot">.</span> CÔTE D'IVOIRE</p>
+      <h1 class="hero__title">IL EST TEMPS<br />DE LIRE</h1>
+      <p class="hero__subtitle">Entrez dans l'univers d'Aminata Koné</p>
+      <p class="hero__text">Auteure de fiction, je tisse des histoires qui transportent, émeuvent et éveillent. À travers mes romans et nouvelles, je donne vie à des univers puissants, peuplés de personnages inoubliables et de destinées qui résonnent longtemps après la dernière page.</p>
+      <a href="#ouvrages" class="hero__cta" id="heroCtaBtn" aria-label="Voir les ouvrages d'Aminata Koné">
+        <span>Voir les ouvrages &rsaquo;</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="hero__ticker" aria-label="Mots-clés éditoriaux" role="marquee">
+    <div class="hero__ticker-track" aria-hidden="true">
+      <span class="ticker-word">Auteure</span><span class="ticker-dot">.</span>
+      <span class="ticker-word">Romans</span><span class="ticker-dot">.</span>
+      <span class="ticker-word">Fiction</span><span class="ticker-dot">.</span>
+      <span class="ticker-word">Nouvelles</span><span class="ticker-dot">.</span>
+      <span class="ticker-word">Dédicaces</span><span class="ticker-dot">.</span>
+      <span class="ticker-word">Rencontres</span>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       À PROPOS
+  ===================================================== -->
+  <section class="section apropos" id="apropos" aria-label="À propos d'Aminata Koné">
+    <div class="container">
+
+      <div class="apropos__grid">
+        <!-- Colonne gauche : texte -->
+        <div class="apropos__text reveal">
+          <span class="section-label">À propos</span>
+          <h2 class="section-title">Derrière<br /><em>les histoires</em></h2>
+
+          <p class="apropos__bio">
+            Aminata Koné est une auteure ivoirienne de fiction dont les romans et nouvelles explorent les émotions universelles à travers des personnages profondément humains. Née et élevée en Côte d'Ivoire, elle puise dans les réalités culturelles, sociales et intimes de son environnement pour tisser des récits qui traversent les frontières.
+          </p>
+          <p class="apropos__bio">
+            Passionnée par la littérature africaine francophone depuis l'enfance, elle commence à écrire ses premières nouvelles en 2018, avant de publier son premier roman en 2022. Son écriture mêle précision psychologique, chaleur humaine et une attention particulière portée aux silences, aux entre-deux et aux liens familiaux.
+          </p>
+
+          <blockquote class="apropos__quote">
+            <p>« J'écris pour donner une voix aux émotions que l'on garde parfois en silence. »</p>
+            <cite>— Aminata Koné</cite>
+          </blockquote>
+        </div>
+
+        <!-- Colonne droite : photo + stats -->
+        <div class="apropos__right reveal reveal--delay">
+          <div class="apropos__photo-wrapper">
+            <img src="aminata.png" alt="Portrait d'Aminata Koné, auteure ivoirienne" class="apropos__photo" loading="lazy" />
+            <div class="apropos__photo-deco" aria-hidden="true"></div>
+          </div>
+
+          <div class="apropos__stats">
+            <div class="apropos__stat">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Ouvrages publiés</span>
+            </div>
+            <div class="apropos__stat">
+              <span class="stat-number">2018</span>
+              <span class="stat-label">Début d'écriture</span>
+            </div>
+            <div class="apropos__stat">
+              <span class="stat-number">CI</span>
+              <span class="stat-label">Auteure ivoirienne</span>
+            </div>
+          </div>
+
+          <ul class="apropos__tags" aria-label="Thèmes et genres">
+            <li class="apropos__tag">Fiction littéraire</li>
+            <li class="apropos__tag">Roman contemporain</li>
+            <li class="apropos__tag">Identité</li>
+            <li class="apropos__tag">Famille</li>
+            <li class="apropos__tag">Nouvelles</li>
+            <li class="apropos__tag">Exil</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CITATION MANIFESTE
+  ===================================================== -->
+  <section class="citation-section" aria-label="Citation d'Aminata Koné">
+    <div class="container">
+      <div class="citation-section__inner reveal">
+        <span class="citation-section__mark" aria-hidden="true">&ldquo;</span>
+        <blockquote class="citation-section__quote">
+          Lire, c'est parfois rencontrer une partie de soi dans l'histoire de quelqu'un d'autre.
+        </blockquote>
+        <cite class="citation-section__author">— Aminata Koné</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       OUVRAGES
+  ===================================================== -->
+  <section class="section ouvrages-section" id="ouvrages" aria-label="Ouvrages d'Aminata Koné">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Bibliographie</span>
+        <h2 class="section-title">Les <em>ouvrages</em></h2>
+        <p class="section-intro">Trois récits pour voyager, ressentir et réfléchir. Chaque livre est une invitation à explorer l'humain dans toute sa complexité.</p>
+      </div>
+
+      <div class="ouvrages-grid">
+
+        <!-- Livre 1 -->
+        <article class="book-card reveal" data-book="1">
+          <div class="book-card__cover-wrap">
+            <img src="cover1.png" alt="Couverture du roman Les Âmes de Lagune" class="book-card__cover" loading="lazy" />
+            <div class="book-card__overlay">
+              <button class="book-card__discover" id="discoverBook1" aria-label="Découvrir Les Âmes de Lagune" onclick="openModal('book1')">
+                Découvrir le livre
+              </button>
+            </div>
+          </div>
+          <div class="book-card__info">
+            <div class="book-card__meta">
+              <span class="book-card__genre">Roman</span>
+              <span class="book-card__year">2022</span>
+            </div>
+            <h3 class="book-card__title">Les Âmes de Lagune</h3>
+            <p class="book-card__desc">Dans les rues animées d'Abidjan, Koua découvre les secrets enfouis de sa famille à travers un carnet mystérieux légué par sa grand-mère.</p>
+            <div class="book-card__actions">
+              <button class="btn-primary" id="cmdBook1" onclick="openModal('book1')">Commander</button>
+              <button class="btn-secondary" id="detailBook1" onclick="openModal('book1')">Lire un extrait</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Livre 2 -->
+        <article class="book-card reveal reveal--delay" data-book="2">
+          <div class="book-card__cover-wrap">
+            <img src="cover2.png" alt="Couverture du roman Entre Deux Rives" class="book-card__cover" loading="lazy" />
+            <div class="book-card__overlay">
+              <button class="book-card__discover" id="discoverBook2" aria-label="Découvrir Entre Deux Rives" onclick="openModal('book2')">
+                Découvrir le livre
+              </button>
+            </div>
+          </div>
+          <div class="book-card__info">
+            <div class="book-card__meta">
+              <span class="book-card__genre">Roman</span>
+              <span class="book-card__year">2023</span>
+            </div>
+            <h3 class="book-card__title">Entre Deux Rives</h3>
+            <p class="book-card__desc">Fatoumata quitte Abidjan pour Paris, portant dans ses bagages des rêves et des regrets. Un roman sur l'exil, l'identité et le courage de se reconstruire.</p>
+            <div class="book-card__actions">
+              <button class="btn-primary" id="cmdBook2" onclick="openModal('book2')">Commander</button>
+              <button class="btn-secondary" id="detailBook2" onclick="openModal('book2')">Lire un extrait</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Livre 3 -->
+        <article class="book-card reveal reveal--delay-2" data-book="3">
+          <div class="book-card__cover-wrap">
+            <img src="cover3.png" alt="Couverture du recueil La Saison des Silences" class="book-card__cover" loading="lazy" />
+            <div class="book-card__overlay">
+              <button class="book-card__discover" id="discoverBook3" aria-label="Découvrir La Saison des Silences" onclick="openModal('book3')">
+                Découvrir le livre
+              </button>
+            </div>
+          </div>
+          <div class="book-card__info">
+            <div class="book-card__meta">
+              <span class="book-card__genre">Nouvelles</span>
+              <span class="book-card__year">2024</span>
+            </div>
+            <h3 class="book-card__title">La Saison des Silences</h3>
+            <p class="book-card__desc">Sept nouvelles qui explorent les silences qui habitent nos relations : le deuil, l'amour naissant, la trahison et la réconciliation.</p>
+            <div class="book-card__actions">
+              <button class="btn-primary" id="cmdBook3" onclick="openModal('book3')">Commander</button>
+              <button class="btn-secondary" id="detailBook3" onclick="openModal('book3')">Lire un extrait</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       MODALES OUVRAGES
+  ===================================================== -->
+
+  <!-- Modal Livre 1 -->
+  <div class="modal" id="modal-book1" role="dialog" aria-modal="true" aria-label="Détails : Les Âmes de Lagune" aria-hidden="true">
+    <div class="modal__backdrop" onclick="closeModal('book1')"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="closeBook1" onclick="closeModal('book1')" aria-label="Fermer">&times;</button>
+      <div class="modal__grid">
+        <div class="modal__cover-col">
+          <img src="cover1.png" alt="Couverture Les Âmes de Lagune" class="modal__cover" />
+          <div class="modal__buy-links">
+            <a href="#contacts" class="btn-primary modal__btn" onclick="closeModal('book1')" id="orderBook1WhatsApp">Commander via WhatsApp</a>
+            <a href="#" class="btn-secondary modal__btn" id="orderBook1Online">Acheter en ligne</a>
+            <a href="#" class="btn-secondary modal__btn" id="extractBook1">Télécharger un extrait</a>
+          </div>
+        </div>
+        <div class="modal__info-col">
+          <span class="modal__genre">Roman · Fiction littéraire</span>
+          <h3 class="modal__title">Les Âmes de Lagune</h3>
+          <p class="modal__author">Aminata Koné</p>
+          <p class="modal__desc">Dans les rues animées d'Abidjan, Koua, une jeune femme tiraillée entre tradition et modernité, découvre les secrets enfouis de sa famille à travers un carnet mystérieux légué par sa grand-mère. Plongée dans un passé qu'elle n'attendait pas, elle devra choisir entre la vérité et la paix du silence.</p>
+          <p class="modal__desc">Un roman profond et lumineux sur la transmission, la mémoire familiale et la quête d'identité dans l'Afrique contemporaine.</p>
+          <div class="modal__details">
+            <div class="modal__detail"><span>Année</span><strong>2022</strong></div>
+            <div class="modal__detail"><span>Éditeur</span><strong>Éditions Présence Africaine</strong></div>
+            <div class="modal__detail"><span>Pages</span><strong>264</strong></div>
+            <div class="modal__detail"><span>Langue</span><strong>Français</strong></div>
+            <div class="modal__detail"><span>Prix</span><strong>10 000 FCFA · 15 €</strong></div>
+            <div class="modal__detail"><span>Formats</span><strong>Broché · Numérique</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Livre 2 -->
+  <div class="modal" id="modal-book2" role="dialog" aria-modal="true" aria-label="Détails : Entre Deux Rives" aria-hidden="true">
+    <div class="modal__backdrop" onclick="closeModal('book2')"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="closeBook2" onclick="closeModal('book2')" aria-label="Fermer">&times;</button>
+      <div class="modal__grid">
+        <div class="modal__cover-col">
+          <img src="cover2.png" alt="Couverture Entre Deux Rives" class="modal__cover" />
+          <div class="modal__buy-links">
+            <a href="#contacts" class="btn-primary modal__btn" onclick="closeModal('book2')" id="orderBook2WhatsApp">Commander via WhatsApp</a>
+            <a href="#" class="btn-secondary modal__btn" id="orderBook2Online">Acheter en ligne</a>
+            <a href="#" class="btn-secondary modal__btn" id="extractBook2">Télécharger un extrait</a>
+          </div>
+        </div>
+        <div class="modal__info-col">
+          <span class="modal__genre">Roman · Fiction contemporaine</span>
+          <h3 class="modal__title">Entre Deux Rives</h3>
+          <p class="modal__author">Aminata Koné</p>
+          <p class="modal__desc">Fatoumata quitte Abidjan pour Paris, portant dans ses bagages des rêves et des regrets. Entre la chaleur de ses origines et la froideur d'un pays qui ne l'attendait pas, elle devra apprendre à exister dans l'entre-deux, cet espace étrange où l'on n'est pleinement ni d'ici, ni de là-bas.</p>
+          <p class="modal__desc">Un roman sur l'exil, l'identité et le courage de se reconstruire loin de ses racines.</p>
+          <div class="modal__details">
+            <div class="modal__detail"><span>Année</span><strong>2023</strong></div>
+            <div class="modal__detail"><span>Éditeur</span><strong>Éditions NEI-CEDA</strong></div>
+            <div class="modal__detail"><span>Pages</span><strong>312</strong></div>
+            <div class="modal__detail"><span>Langue</span><strong>Français</strong></div>
+            <div class="modal__detail"><span>Prix</span><strong>9 500 FCFA · 14 €</strong></div>
+            <div class="modal__detail"><span>Formats</span><strong>Broché · Numérique</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Livre 3 -->
+  <div class="modal" id="modal-book3" role="dialog" aria-modal="true" aria-label="Détails : La Saison des Silences" aria-hidden="true">
+    <div class="modal__backdrop" onclick="closeModal('book3')"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="closeBook3" onclick="closeModal('book3')" aria-label="Fermer">&times;</button>
+      <div class="modal__grid">
+        <div class="modal__cover-col">
+          <img src="cover3.png" alt="Couverture La Saison des Silences" class="modal__cover" />
+          <div class="modal__buy-links">
+            <a href="#contacts" class="btn-primary modal__btn" onclick="closeModal('book3')" id="orderBook3WhatsApp">Commander via WhatsApp</a>
+            <a href="#" class="btn-secondary modal__btn" id="orderBook3Online">Acheter en ligne</a>
+            <a href="#" class="btn-secondary modal__btn" id="extractBook3">Télécharger un extrait</a>
+          </div>
+        </div>
+        <div class="modal__info-col">
+          <span class="modal__genre">Nouvelles · Fiction</span>
+          <h3 class="modal__title">La Saison des Silences</h3>
+          <p class="modal__author">Aminata Koné</p>
+          <p class="modal__desc">Sept nouvelles qui explorent les silences qui habitent nos relations : celui du deuil, de l'amour naissant, de la trahison et de la réconciliation. Des histoires courtes, mais longtemps habitées.</p>
+          <p class="modal__desc">Un recueil d'une rare densité émotionnelle, où chaque nouvelle est un univers à elle seule.</p>
+          <div class="modal__details">
+            <div class="modal__detail"><span>Année</span><strong>2024</strong></div>
+            <div class="modal__detail"><span>Éditeur</span><strong>Éditions Nalis</strong></div>
+            <div class="modal__detail"><span>Pages</span><strong>176</strong></div>
+            <div class="modal__detail"><span>Langue</span><strong>Français</strong></div>
+            <div class="modal__detail"><span>Prix</span><strong>8 000 FCFA · 12 €</strong></div>
+            <div class="modal__detail"><span>Formats</span><strong>Broché · Numérique · PDF</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       CONTACTS
+  ===================================================== -->
+  <section class="section contacts-section" id="contacts" aria-label="Contacter Aminata Koné">
+    <div class="container">
+      <div class="contacts-grid">
+
+        <!-- Colonne gauche : infos -->
+        <div class="contacts-info reveal">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Entrons en<br /><em>contact</em></h2>
+          <p class="contacts-intro">Pour une interview, une invitation, une dédicace, un partenariat ou toute demande professionnelle, écrivez-nous directement.</p>
+
+          <ul class="contacts-list" aria-label="Informations de contact">
+            <li class="contacts-list__item">
+              <span class="contacts-list__icon" aria-hidden="true">✉</span>
+              <a href="mailto:contact@aminatakone.com" id="contactEmail" class="contacts-list__link">contact@aminatakone.com</a>
+            </li>
+            <li class="contacts-list__item">
+              <span class="contacts-list__icon" aria-hidden="true">✆</span>
+              <a href="tel:+2250700000000" id="contactPhone" class="contacts-list__link">+225 07 00 00 00 00</a>
+            </li>
+            <li class="contacts-list__item">
+              <span class="contacts-list__icon" aria-hidden="true">💬</span>
+              <a href="https://wa.me/2250700000000" id="contactWhatsApp" class="contacts-list__link" target="_blank" rel="noopener">WhatsApp</a>
+            </li>
+          </ul>
+
+          <div class="contacts-social" aria-label="Réseaux sociaux">
+            <a href="#" class="contacts-social__link" id="socialInstagram" aria-label="Instagram d'Aminata Koné" target="_blank" rel="noopener">Instagram</a>
+            <a href="#" class="contacts-social__link" id="socialFacebook" aria-label="Facebook d'Aminata Koné" target="_blank" rel="noopener">Facebook</a>
+            <a href="#" class="contacts-social__link" id="socialTikTok" aria-label="TikTok d'Aminata Koné" target="_blank" rel="noopener">TikTok</a>
+            <a href="#" class="contacts-social__link" id="socialLinkedIn" aria-label="LinkedIn d'Aminata Koné" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- Colonne droite : formulaire -->
+        <div class="contacts-form-wrap reveal reveal--delay">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Formulaire de contact">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="formNom" class="form-label">Nom et prénom <span aria-hidden="true">*</span></label>
+                <input type="text" id="formNom" name="nom" class="form-input" placeholder="Votre nom complet" required autocomplete="name" />
+                <span class="form-error" id="errNom" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="formEmail" class="form-label">Adresse e-mail <span aria-hidden="true">*</span></label>
+                <input type="email" id="formEmail" name="email" class="form-input" placeholder="votre@email.com" required autocomplete="email" />
+                <span class="form-error" id="errEmail" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="formTel" class="form-label">Téléphone</label>
+                <input type="tel" id="formTel" name="telephone" class="form-input" placeholder="+225 00 00 00 00 00" autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="formOrga" class="form-label">Organisation</label>
+                <input type="text" id="formOrga" name="organisation" class="form-input" placeholder="Média, école, institution…" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="formMotif" class="form-label">Motif de la demande <span aria-hidden="true">*</span></label>
+              <select id="formMotif" name="motif" class="form-select" required>
+                <option value="" disabled selected>Sélectionnez un motif</option>
+                <option value="interview">Interview</option>
+                <option value="partenariat">Partenariat</option>
+                <option value="dedicace">Dédicace</option>
+                <option value="evenement">Invitation à un événement</option>
+                <option value="commande">Commande d'ouvrage</option>
+                <option value="intervention">Intervention</option>
+                <option value="autre">Autre demande</option>
+              </select>
+              <span class="form-error" id="errMotif" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="formMessage" class="form-label">Message <span aria-hidden="true">*</span></label>
+              <textarea id="formMessage" name="message" class="form-textarea" rows="5" placeholder="Décrivez votre demande…" required></textarea>
+              <span class="form-error" id="errMessage" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group form-group--consent">
+              <label class="form-checkbox-label" for="formConsent">
+                <input type="checkbox" id="formConsent" name="consent" class="form-checkbox" required />
+                <span class="form-checkbox-custom" aria-hidden="true"></span>
+                J'accepte que mes données soient utilisées pour traiter ma demande de contact.
+              </label>
+              <span class="form-error" id="errConsent" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn-primary form-submit" id="formSubmitBtn">
+              <span>Envoyer le message</span>
+            </button>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              ✓ Votre message a bien été envoyé. Nous vous répondrons dans les meilleurs délais.
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       FOOTER
+  ===================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <a href="#accueil" class="footer__logo" id="footerLogo" aria-label="Aminata Koné — Retour en haut">
+          <img src="logo-transparent.png" alt="Logo Aminata Koné" class="footer__logo-img" loading="lazy" />
+        </a>
+        <p class="footer__signature">Des histoires puissantes, des émotions sincères et des personnages inoubliables.</p>
+        <nav class="footer__nav" aria-label="Navigation footer">
+          <a href="#accueil"  class="footer__nav-link" id="footerNavAccueil">Accueil</a>
+          <a href="#apropos"  class="footer__nav-link" id="footerNavApropos">À propos</a>
+          <a href="#ouvrages" class="footer__nav-link" id="footerNavOuvrages">Ouvrages</a>
+          <a href="#contacts" class="footer__nav-link" id="footerNavContacts">Contacts</a>
+        </nav>
+        <div class="footer__social" aria-label="Réseaux sociaux">
+          <a href="#" class="footer__social-link" id="footerSocialIG" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+          <a href="#" class="footer__social-link" id="footerSocialFB" aria-label="Facebook" target="_blank" rel="noopener">FB</a>
+          <a href="#" class="footer__social-link" id="footerSocialTT" aria-label="TikTok" target="_blank" rel="noopener">TT</a>
+          <a href="#" class="footer__social-link" id="footerSocialLI" aria-label="LinkedIn" target="_blank" rel="noopener">LI</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2026 Aminata Koné. Tous droits réservés.</p>
+        <div class="footer__legal">
+          <a href="#" class="footer__legal-link" id="footerMentions">Mentions légales</a>
+          <a href="#" class="footer__legal-link" id="footerPrivacy">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       BOUTON WHATSAPP FLOTTANT
+  ===================================================== -->
+  <a href="https://wa.me/2250700000000" class="whatsapp-btn" id="whatsappFloatingBtn" aria-label="Contacter Aminata Koné sur WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>

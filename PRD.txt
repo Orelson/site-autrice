@@ -1,0 +1,1251 @@
+Prd complet — site web one page d’Aminata Koné
+
+Version : 1.0
+Type de site : site vitrine éditorial one page
+Propriétaire du site : Aminata Koné
+Activité : auteure ivoirienne de livres de fiction
+Langue principale : français
+Zone principale : Côte d’Ivoire et Afrique francophone
+
+Présentation du projet
+
+Le projet consiste à créer un site web professionnel pour Aminata Koné afin de présenter son univers littéraire, ses ouvrages, son parcours et ses coordonnées.
+
+Le site doit renforcer son image d’auteure, faciliter la découverte de ses livres et permettre aux lecteurs, médias, organisateurs d’événements, libraires et partenaires de la contacter facilement.
+
+Le site principal doit fonctionner sur une seule page. Les éléments du menu doivent rediriger vers les différentes sections de la page à l’aide d’un défilement fluide.
+
+Le menu principal contiendra uniquement :
+
+Accueil
+À propos
+Ouvrages
+Contacts
+Vision du produit
+
+Créer une expérience éditoriale sobre, élégante et mémorable qui place Aminata Koné et son univers littéraire au centre du site.
+
+Le site ne doit pas ressembler à un simple portfolio générique. Il doit évoquer l’univers du livre, de l’écriture, de la fiction, de l’imagination et de la transmission.
+
+La direction artistique doit s’appuyer sur :
+
+une palette ivoire, crème, beige clair et noir
+une typographie serif élégante pour les titres
+une typographie sans serif lisible pour les textes
+des compositions aérées
+de grandes photographies
+des blocs éditoriaux inspirés des couvertures de magazines
+des animations discrètes
+une mise en page premium, mais facile à parcourir
+Problématique
+
+Aminata Koné doit disposer d’un espace numérique officiel qui lui permet de centraliser :
+
+son identité d’auteure
+sa biographie
+ses ouvrages
+ses liens d’achat ou de commande
+ses actualités principales
+ses informations de contact
+ses liens vers les réseaux sociaux
+
+Sans ce site, les informations liées à son travail risquent d’être dispersées entre plusieurs plateformes sociales, publications ou points de vente.
+
+Objectifs du site
+
+Objectifs principaux
+
+construire une image professionnelle et crédible autour d’Aminata Koné
+présenter clairement son parcours et son univers
+mettre ses ouvrages en valeur
+faciliter l’achat ou la commande de ses livres
+permettre aux visiteurs de la contacter
+renforcer sa visibilité dans les moteurs de recherche
+créer un point de référence officiel pour les médias et partenaires
+
+Objectifs secondaires
+
+augmenter le nombre de lecteurs intéressés par ses ouvrages
+générer des demandes d’interviews, de partenariats et d’invitations
+faciliter l’organisation de dédicaces et de rencontres
+développer sa communauté sur les réseaux sociaux
+préparer la marque personnelle de l’auteure pour ses futurs ouvrages
+Publics cibles
+
+Lecteurs de fiction
+
+Personnes qui souhaitent découvrir de nouveaux romans, nouvelles et histoires écrites par des auteurs africains ou francophones.
+
+Lecteurs ivoiriens et africains
+
+Public intéressé par des histoires, personnages et univers proches des réalités culturelles africaines.
+
+Libraires et distributeurs
+
+Professionnels qui souhaitent référencer, distribuer ou promouvoir les ouvrages d’Aminata Koné.
+
+Médias et journalistes
+
+Personnes qui souhaitent obtenir des informations fiables sur l’auteure, préparer une interview ou écrire un article.
+
+Organisateurs d’événements
+
+Structures qui souhaitent inviter Aminata Koné pour une rencontre, une conférence, une dédicace, un salon du livre ou un atelier.
+
+Établissements scolaires et universitaires
+
+Écoles, bibliothèques, universités et associations qui souhaitent organiser une activité autour de la lecture ou de l’écriture.
+
+Partenaires culturels
+
+Maisons d’édition, institutions, centres culturels, associations et organisations qui souhaitent développer une collaboration.
+
+Proposition de valeur
+
+Le site doit permettre aux visiteurs de découvrir Aminata Koné comme une auteure ivoirienne de fiction dont les histoires invitent à voyager, ressentir, réfléchir et explorer des personnages profondément humains.
+
+Proposition de valeur principale :
+
+« Des histoires puissantes, des émotions sincères et des personnages inoubliables. »
+
+Périmètre du projet
+
+Le produit initial comprend :
+
+un site one page
+un menu de navigation avec ancres
+une hero section
+une section à propos
+une section ouvrages
+une section contacts
+un footer
+un formulaire de contact
+des liens vers les réseaux sociaux
+des boutons d’achat ou de commande des ouvrages
+une interface d’administration simple
+une optimisation mobile
+une optimisation SEO
+un système de suivi des visites et clics
+des animations légères
+
+Le produit initial ne comprend pas :
+
+une boutique en ligne complète
+un espace membre
+un espace lecteur
+un blog complet
+un système de paiement développé sur mesure
+une application mobile
+une plateforme de lecture numérique
+un système complexe de gestion d’événements
+
+Ces fonctions pourront être ajoutées dans une deuxième version.
+
+Structure générale de la page
+
+8.1. Barre de navigation
+
+La barre de navigation apparaît en haut de la page.
+
+Contenu :
+
+Accueil
+À propos
+logo AK
+Ouvrages
+Contacts
+
+Comportement :
+
+le logo est placé au centre sur ordinateur
+le menu reste visible lors du défilement
+un fond ivoire légèrement transparent peut apparaître lorsque l’utilisateur commence à défiler
+chaque lien redirige vers la section correspondante
+le défilement entre les sections doit être fluide
+le lien actif peut être souligné ou marqué discrètement
+sur mobile, le menu est remplacé par un bouton hamburger
+
+Le logo doit comporter :
+
+les initiales AK
+une typographie serif élégante
+le nom Aminata Koné en petite taille
+une version noire sur fond ivoire
+une version ivoire sur fond noir
+
+8.2. Hero section
+
+La hero section doit reprendre la structure visuelle du modèle fourni.
+
+Composition desktop :
+
+photographie d’Aminata Koné à gauche
+contenu textuel à droite
+fond ivoire
+motifs circulaires ou lignes fines décoratives
+grande typographie serif
+bouton d’appel à l’action
+bandeau éditorial en bas
+
+Contenu recommandé :
+
+Surtitre :
+
+« Auteure . Fiction . Côte d’Ivoire »
+
+Titre principal :
+
+« Chaque livre est un voyage »
+
+Sous-titre :
+
+« Plongez dans l’univers d’Aminata Koné »
+
+Texte :
+
+« Des histoires puissantes, des émotions sincères et des personnages inoubliables. À travers ses romans, Aminata Koné invite ses lecteurs à explorer l’humain, à rêver, à réfléchir et à ressentir. »
+
+Bouton principal :
+
+« Découvrir les ouvrages »
+
+Action du bouton :
+
+Le bouton fait défiler la page jusqu’à la section ouvrages.
+
+Bandeau inférieur :
+
+« Auteure . Fiction . Romans . Lecture . Imagination . Dédicaces »
+
+Exigences visuelles :
+
+la photographie doit rester naturelle
+le visage doit rester visible sur tous les formats
+aucun texte ne doit chevaucher le visage
+la zone textuelle doit rester lisible
+la hero section doit remplir la majorité du premier écran
+le bouton doit être immédiatement identifiable
+la mise en page doit être équilibrée
+
+8.3. Section à propos
+
+Objectif :
+
+Présenter Aminata Koné, son parcours, sa vision de l’écriture et les thèmes qu’elle aborde.
+
+Contenu recommandé :
+
+titre de section
+courte introduction
+biographie complète
+photographie secondaire
+citation de l’auteure
+quelques informations clés
+
+Titre possible :
+
+« Derrière les histoires »
+
+Informations clés possibles :
+
+auteure ivoirienne
+genres littéraires
+influences
+thèmes abordés
+année de début d’écriture
+nombre d’ouvrages publiés
+engagements culturels ou sociaux
+
+Structure recommandée :
+
+Colonne gauche :
+
+titre
+biographie
+citation
+
+Colonne droite :
+
+photographie
+éléments graphiques
+chiffres ou informations courtes
+
+Exemple de citation :
+
+« J’écris pour donner une voix aux émotions que l’on garde parfois en silence. »
+
+8.4. Section ouvrages
+
+Objectif :
+
+Présenter les livres publiés par Aminata Koné et encourager leur découverte ou leur achat.
+
+Chaque ouvrage doit être présenté dans une carte comprenant :
+
+couverture du livre
+titre
+catégorie
+année de publication
+courte description
+prix, si nécessaire
+formats disponibles
+bouton de découverte
+bouton d’achat ou de commande
+
+Exemples de boutons :
+
+Découvrir le livre
+Commander
+Acheter en ligne
+Lire un extrait
+Trouver une librairie
+
+Informations détaillées pour chaque livre :
+
+titre
+sous-titre
+couverture
+résumé court
+résumé complet
+genre
+nombre de pages
+année de publication
+maison d’édition
+langue
+code isbn
+formats disponibles
+prix
+liens d’achat
+points de vente
+extrait téléchargeable
+critiques ou distinctions
+
+Comportement recommandé :
+
+Lorsqu’un utilisateur clique sur « Découvrir le livre », une fenêtre ou un panneau s’ouvre avec les informations détaillées.
+
+Cette solution permet de conserver une expérience one page sans créer une page différente pour chaque ouvrage.
+
+Sur ordinateur :
+
+affichage de deux ou trois cartes par ligne selon le nombre de livres
+
+Sur tablette :
+
+deux cartes par ligne
+
+Sur mobile :
+
+une carte par ligne
+possibilité d’utiliser un carrousel horizontal
+
+8.5. Section citation ou manifeste
+
+Cette section est facultative, mais recommandée pour renforcer l’identité éditoriale du site.
+
+Exemple :
+
+« Lire, c’est parfois rencontrer une partie de soi dans l’histoire de quelqu’un d’autre. »
+
+La citation peut être affichée sur un fond noir avec un texte ivoire.
+
+8.6. Section contacts
+
+Objectif :
+
+Permettre aux visiteurs de contacter facilement Aminata Koné ou son équipe.
+
+Contenu :
+
+titre de section
+texte d’introduction
+adresse email
+numéro de téléphone professionnel
+lien WhatsApp
+liens vers les réseaux sociaux
+formulaire de contact
+
+Titre possible :
+
+« Entrons en contact »
+
+Texte possible :
+
+« Pour une interview, une invitation, une dédicace, un partenariat ou une demande professionnelle, écrivez-nous directement. »
+
+Champs du formulaire :
+
+nom et prénom
+adresse email
+numéro de téléphone
+organisation
+motif de la demande
+message
+case de consentement
+bouton d’envoi
+
+Motifs proposés :
+
+interview
+partenariat
+dédicace
+invitation à un événement
+commande d’ouvrage
+intervention
+autre demande
+
+Comportement du formulaire :
+
+validation des champs avant envoi
+message d’erreur clair
+message de confirmation
+envoi du message vers l’adresse officielle
+protection contre le spam
+conservation minimale des données
+possibilité d’envoyer une notification automatique
+
+Message de confirmation :
+
+« Votre message a bien été envoyé. Nous vous répondrons dans les meilleurs délais. »
+
+8.7. Footer
+
+Contenu :
+
+logo AK
+nom Aminata Koné
+courte signature
+liens du menu
+réseaux sociaux
+email
+mentions légales
+politique de confidentialité
+copyright
+
+Exemple :
+
+« © 2026 Aminata Koné. Tous droits réservés. »
+
+Parcours utilisateurs
+
+Parcours lecteur
+
+Le visiteur arrive sur la hero section.
+Il comprend immédiatement qu’Aminata Koné est une auteure de fiction.
+Il clique sur « Découvrir les ouvrages ».
+Il consulte les différents livres.
+Il ouvre la fiche d’un ouvrage.
+Il clique sur le bouton d’achat ou de commande.
+
+Parcours journaliste
+
+Le journaliste découvre la présentation de l’auteure.
+Il consulte sa biographie.
+Il vérifie ses ouvrages publiés.
+Il se rend dans la section contacts.
+Il sélectionne « Interview ».
+Il envoie sa demande.
+
+Parcours organisateur d’événement
+
+L’organisateur consulte le parcours d’Aminata Koné.
+Il examine ses thèmes et son positionnement.
+Il accède au formulaire.
+Il sélectionne « Invitation à un événement ».
+Il fournit les informations principales.
+L’équipe reçoit la demande.
+
+Parcours libraire
+
+Le libraire consulte les ouvrages.
+Il examine les informations disponibles.
+Il clique sur « Devenir point de vente » ou utilise le formulaire.
+Il envoie une demande de partenariat ou de distribution.
+Fonctionnalités principales
+
+Navigation par ancres
+
+Chaque lien du menu doit correspondre à une section précise :
+
+Accueil : hero section
+À propos : biographie
+Ouvrages : catalogue
+Contacts : formulaire
+
+Menu fixe
+
+Le menu reste accessible pendant le défilement.
+
+Défilement fluide
+
+Le passage d’une section à une autre doit être fluide.
+
+Fiches d’ouvrages
+
+Les détails d’un ouvrage s’affichent dans une fenêtre modale, un panneau latéral ou un accordéon.
+
+Liens d’achat
+
+Chaque livre peut contenir plusieurs options :
+
+acheter sur le site de l’éditeur
+commander via WhatsApp
+acheter dans une librairie
+acheter sur une plateforme externe
+
+Formulaire de contact
+
+Les messages doivent être envoyés vers une adresse email définie dans l’administration.
+
+Réseaux sociaux
+
+Le site peut intégrer les liens suivants :
+
+Facebook
+Instagram
+TikTok
+LinkedIn
+YouTube
+
+Bouton WhatsApp
+
+Un bouton WhatsApp discret peut apparaître en bas de l’écran.
+
+Il ne doit pas masquer le contenu sur mobile.
+
+Téléchargement d’extraits
+
+L’administration peut ajouter un fichier pdf pour permettre au visiteur de lire un extrait.
+
+Partage social
+
+Chaque ouvrage peut disposer de boutons de partage :
+
+Facebook
+WhatsApp
+LinkedIn
+copie du lien
+Interface d’administration
+
+L’interface d’administration doit permettre à une personne non technique de gérer le contenu.
+
+Fonctions attendues :
+
+Gestion de la hero section
+
+modifier le surtitre
+modifier le titre
+modifier le sous-titre
+modifier le paragraphe
+modifier le bouton
+remplacer la photographie
+
+Gestion de la section à propos
+
+modifier la biographie
+ajouter ou remplacer une photographie
+modifier la citation
+modifier les informations clés
+
+Gestion des ouvrages
+
+ajouter un livre
+modifier un livre
+supprimer un livre
+changer l’ordre des livres
+téléverser une couverture
+ajouter un résumé
+ajouter un prix
+ajouter un lien d’achat
+ajouter un extrait pdf
+définir la disponibilité
+afficher ou masquer un ouvrage
+
+Gestion des contacts
+
+modifier l’adresse email
+modifier le téléphone
+modifier le lien WhatsApp
+modifier les réseaux sociaux
+consulter les messages reçus
+
+Gestion du référencement
+
+modifier le titre SEO
+modifier la méta-description
+modifier l’image de partage
+renseigner les textes alternatifs
+Design system
+
+12.1. Palette principale
+
+Ivoire principal :
+
+hexadécimal : #f7f2e8
+
+Ivoire clair :
+
+hexadécimal : #fcfaf5
+
+Crème :
+
+hexadécimal : #eee4d4
+
+Beige doux :
+
+hexadécimal : #d8c5aa
+
+Noir principal :
+
+hexadécimal : #111111
+
+Gris texte :
+
+hexadécimal : #454545
+
+Blanc :
+
+hexadécimal : #ffffff
+
+La couleur noire doit principalement être utilisée pour :
+
+les titres
+les boutons
+le menu
+les séparateurs
+les zones de contraste
+
+La couleur ivoire doit dominer l’ensemble du site.
+
+12.2. Typographies
+
+Titres principaux :
+
+typographie serif élégante
+contraste élevé
+style éditorial
+
+Options recommandées :
+
+Cormorant Garamond
+Bodoni Moda
+DM Serif Display
+Playfair Display
+
+Textes et navigation :
+
+typographie sans serif simple
+excellente lisibilité sur mobile
+
+Options recommandées :
+
+Inter
+Manrope
+Montserrat
+DM Sans
+
+Association recommandée :
+
+Bodoni Moda pour les titres
+Manrope pour les textes
+
+12.3. Boutons
+
+Bouton principal :
+
+fond noir
+texte ivoire ou blanc
+forme rectangulaire
+bordure peu arrondie ou sans arrondi
+texte en majuscules
+animation légère au survol
+
+Bouton secondaire :
+
+fond transparent
+bordure noire
+texte noir
+
+États nécessaires :
+
+normal
+survol
+actif
+focus clavier
+désactivé
+chargement
+
+12.4. Espacements
+
+Le site doit utiliser une grille cohérente basée sur des multiples de huit pixels.
+
+Espacements recommandés :
+
+8 pixels
+16 pixels
+24 pixels
+32 pixels
+48 pixels
+64 pixels
+96 pixels
+120 pixels
+
+Les sections doivent disposer de suffisamment d’espace vertical pour conserver un rendu premium.
+
+Responsive design
+
+Le site doit être conçu en priorité pour les appareils mobiles, puis adapté aux écrans plus larges.
+
+Formats à prendre en compte :
+
+mobile compact : 320 à 374 pixels
+mobile standard : 375 à 479 pixels
+grand mobile : 480 à 767 pixels
+tablette : 768 à 1023 pixels
+ordinateur portable : 1024 à 1439 pixels
+grand écran : 1440 pixels et plus
+
+Comportement de la hero section
+
+Sur ordinateur :
+
+image à gauche
+texte à droite
+logo centré
+menu réparti autour du logo
+
+Sur tablette :
+
+image et texte peuvent rester côte à côte si l’espace le permet
+la taille du titre doit diminuer
+les marges doivent être réduites
+
+Sur mobile :
+
+logo à gauche ou centré
+menu hamburger à droite
+photographie au-dessus du texte
+titre sur deux ou trois lignes
+bouton en pleine largeur ou presque
+bandeau inférieur adapté ou transformé en ligne défilante
+aucun défilement horizontal
+
+Comportement des ouvrages
+
+trois colonnes maximum sur grand écran
+deux colonnes sur tablette
+une colonne sur mobile
+
+Comportement du formulaire
+
+deux colonnes sur ordinateur pour les champs courts
+une seule colonne sur mobile
+bouton facilement accessible avec le pouce
+Animations
+
+Les animations doivent rester légères et élégantes.
+
+Animations recommandées :
+
+apparition progressive des textes
+léger déplacement vertical lors de l’apparition
+zoom très subtil sur les couvertures de livres
+changement de fond du bouton au survol
+soulignement progressif des liens du menu
+transitions douces entre les sections
+apparition de la navigation fixe
+
+Les animations doivent être désactivées ou réduites pour les utilisateurs qui ont activé l’option de réduction des mouvements.
+
+Accessibilité
+
+Le site doit respecter les principes du niveau AA des normes WCAG.
+
+Exigences :
+
+contraste suffisant entre les textes et les fonds
+textes alternatifs pour toutes les images
+navigation complète au clavier
+focus visible
+formulaires correctement étiquetés
+messages d’erreur explicites
+tailles de texte lisibles
+boutons suffisamment grands
+titres organisés dans un ordre logique
+aucune information transmise uniquement par une couleur
+compatibilité avec les lecteurs d’écran
+possibilité de réduire les animations
+
+Taille minimale recommandée pour les textes :
+
+16 pixels pour le corps du texte
+14 pixels uniquement pour les informations secondaires
+Référencement naturel
+
+Le site doit être optimisé pour les recherches liées à :
+
+Aminata Koné
+auteure ivoirienne
+auteure de fiction ivoirienne
+romans ivoiriens
+littérature ivoirienne
+livres de fiction africains
+romancière ivoirienne
+littérature africaine francophone
+
+Éléments SEO nécessaires :
+
+titre de page optimisé
+méta-description
+balise canonique
+textes alternatifs
+structure de titres claire
+url propre
+fichier sitemap
+fichier robots.txt
+données structurées
+optimisation des images
+partage social
+nom de domaine sécurisé
+
+Titre SEO recommandé :
+
+« Aminata Koné | Auteure ivoirienne de livres de fiction »
+
+Méta-description recommandée :
+
+« Découvrez l’univers littéraire d’Aminata Koné, auteure ivoirienne de fiction, ses romans, son parcours et ses prochaines rencontres. »
+
+Données structurées recommandées :
+
+Person
+Author
+Book
+WebSite
+Organization
+Event, si des événements sont ajoutés
+Partage sur les réseaux sociaux
+
+Le site doit disposer d’une image de partage optimisée.
+
+Format recommandé :
+
+1200 × 630 pixels
+
+Informations affichées lors du partage :
+
+photographie d’Aminata Koné
+logo AK
+nom Aminata Koné
+mention « Auteure ivoirienne de fiction »
+couleurs ivoire et noir
+Performance
+
+Objectifs recommandés :
+
+chargement initial inférieur à trois secondes sur une connexion mobile correcte
+score Lighthouse supérieur à 90 sur ordinateur
+score Lighthouse supérieur à 80 sur mobile
+images converties en webp ou avif
+chargement différé des images non visibles
+polices limitées à deux familles
+scripts inutiles supprimés
+compression des fichiers
+mise en cache
+hébergement avec certificat ssl
+
+Indicateurs techniques :
+
+lcp inférieur à 2,5 secondes
+cls inférieur à 0,1
+inp inférieur à 200 millisecondes
+Sécurité
+
+Exigences :
+
+certificat ssl
+protection du formulaire contre le spam
+validation des informations côté client et côté serveur
+limitation des tentatives d’envoi
+sauvegardes régulières
+mise à jour des dépendances
+mots de passe administrateur sécurisés
+authentification protégée
+aucune clé privée visible dans le code public
+protection contre les injections
+protection contre les téléchargements malveillants
+Protection des données
+
+Le site doit informer les visiteurs de la manière dont leurs données sont utilisées.
+
+Données collectées par le formulaire :
+
+nom
+adresse email
+téléphone, si renseigné
+organisation
+message
+
+Règles :
+
+collecter uniquement les données nécessaires
+ne pas vendre les données
+permettre une demande de suppression
+afficher une case de consentement
+définir une durée de conservation
+sécuriser les messages reçus
+
+Le site devra comporter :
+
+des mentions légales
+une politique de confidentialité
+une information sur les cookies
+
+Ces pages peuvent être séparées du site principal sans être ajoutées au menu principal.
+
+Outils de mesure
+
+Outils recommandés :
+
+Google Analytics
+Google Search Console
+Meta Pixel uniquement si des campagnes publicitaires sont prévues
+Microsoft Clarity pour analyser les comportements
+système de suivi des clics sur WhatsApp
+suivi des clics vers les librairies
+
+Événements à mesurer :
+
+clic sur « Découvrir les ouvrages »
+ouverture d’une fiche de livre
+clic sur « Commander »
+clic sur WhatsApp
+clic sur un réseau social
+téléchargement d’un extrait
+envoi d’un formulaire
+profondeur de défilement
+durée moyenne sur la page
+Indicateurs de réussite
+
+Indicateurs principaux :
+
+nombre de visites
+nombre de visiteurs uniques
+taux de consultation de la section ouvrages
+nombre de clics sur les liens d’achat
+nombre de demandes de contact
+nombre de demandes d’interview
+nombre de téléchargements d’extraits
+nombre de clics sur WhatsApp
+taux d’engagement
+durée moyenne de visite
+
+Objectifs indicatifs pour les trois premiers mois :
+
+au moins 40 % des visiteurs atteignent la section ouvrages
+au moins 10 % cliquent sur un ouvrage
+au moins 3 % réalisent une action de contact ou de commande
+un taux de rebond inférieur à 60 %
+une durée moyenne de visite supérieure à une minute
+
+Ces objectifs devront être ajustés selon le volume réel de trafic.
+
+User stories
+
+En tant que lecteur, je veux comprendre rapidement qui est Aminata Koné afin de savoir si son univers littéraire peut m’intéresser.
+
+En tant que lecteur, je veux consulter les ouvrages disponibles afin de choisir un livre.
+
+En tant que lecteur, je veux savoir où acheter un ouvrage afin de pouvoir le commander facilement.
+
+En tant que journaliste, je veux accéder à une biographie claire afin de préparer un article ou une interview.
+
+En tant qu’organisateur, je veux contacter Aminata Koné afin de lui proposer une intervention.
+
+En tant que libraire, je veux obtenir des informations sur ses livres afin d’envisager une distribution.
+
+En tant qu’administrateur, je veux modifier les informations du site sans toucher au code.
+
+En tant qu’administrateur, je veux ajouter un nouvel ouvrage afin de maintenir le site à jour.
+
+Critères d’acceptation
+
+Navigation
+
+les quatre éléments du menu sont présents
+chaque élément redirige vers la bonne section
+le défilement est fluide
+le menu mobile fonctionne
+le menu ne masque pas les titres des sections
+
+Hero section
+
+le logo AK est présent
+la photographie d’Aminata Koné apparaît correctement
+le titre est lisible sur tous les écrans
+le bouton redirige vers les ouvrages
+aucun contenu important n’est coupé
+
+Section à propos
+
+la biographie est lisible
+la photographie est optimisée
+la citation est visible
+la section s’adapte au mobile
+
+Ouvrages
+
+chaque livre dispose d’une couverture
+chaque livre possède une description
+les boutons fonctionnent
+les fiches détaillées peuvent être ouvertes et fermées
+les liens externes s’ouvrent correctement
+le contenu peut être modifié depuis l’administration
+
+Contacts
+
+tous les champs obligatoires sont contrôlés
+les messages sont envoyés
+un message de confirmation apparaît
+les erreurs sont compréhensibles
+le formulaire est protégé contre le spam
+
+Responsive
+
+aucun défilement horizontal
+les textes restent lisibles à 320 pixels
+les images ne sont pas déformées
+les boutons sont facilement cliquables
+la mise en page reste cohérente sur tablette
+
+Performance
+
+les images sont compressées
+les pages ne présentent pas de déplacement visuel important
+les scripts ne bloquent pas l’affichage
+le site fonctionne sur une connexion mobile
+Navigateurs pris en charge
+
+Le site doit fonctionner sur les versions récentes de :
+
+Google Chrome
+Safari
+Microsoft Edge
+Mozilla Firefox
+Samsung Internet
+navigateurs intégrés à Facebook et Instagram
+
+Le site doit aussi être testé sur :
+
+Android
+iPhone
+iPad
+ordinateur Windows
+Mac
+Recommandation technique
+
+Option recommandée pour un site rapide et évolutif :
+
+Frontend :
+
+Next.js
+TypeScript
+Tailwind CSS
+
+Gestion du contenu :
+
+Sanity
+Strapi
+Supabase
+ou un tableau de bord personnalisé simple
+
+Formulaire :
+
+Resend
+Brevo
+Formspree
+ou fonction serveur personnalisée
+
+Hébergement :
+
+Vercel
+Netlify
+Hostinger avec serveur compatible
+autre hébergement moderne avec ssl
+
+Images :
+
+Cloudinary
+stockage du CMS
+optimisation native de Next.js
+
+Base de données éventuelle :
+
+Supabase
+PostgreSQL
+
+Cette architecture permet d’obtenir un site rapide, sécurisé et facile à mettre à jour.
+
+Une solution WordPress peut également convenir si l’objectif principal est de faciliter la gestion par une équipe non technique. Elle devra cependant être correctement optimisée pour éviter les lenteurs et l’accumulation de plugins.
+
+Nom de domaine
+
+Options possibles :
+
+aminatakone.com
+aminatakone.ci
+aminatakonebooks.com
+universaminatakone.com
+
+Recommandation principale :
+
+aminatakone.com
+
+Le domaine en .ci peut être acheté en complément pour protéger l’identité locale de la marque.
+
+Contenus à préparer
+
+Identité
+
+logo AK final
+versions du logo
+palette validée
+typographies validées
+
+Photographies
+
+photo principale de la hero section
+photo pour la section à propos
+portraits horizontaux et verticaux
+photographies de dédicaces ou événements
+
+Biographie
+
+biographie courte
+biographie complète
+citation personnelle
+vision de l’écriture
+
+Ouvrages
+
+couvertures en haute résolution
+résumés
+prix
+formats
+isbn
+années de publication
+maisons d’édition
+liens d’achat
+points de vente
+extraits pdf
+
+Contacts
+
+email officiel
+numéro professionnel
+WhatsApp
+réseaux sociaux
+personne chargée des demandes
+
+Informations légales
+
+nom du propriétaire
+responsable de publication
+hébergeur
+politique de confidentialité
+gestion des données
+Version minimale viable
+
+La première version doit contenir :
+
+la navigation
+la hero section
+la section à propos
+la section ouvrages
+les liens d’achat
+la section contacts
+le formulaire
+le footer
+le responsive design
+le SEO de base
+les statistiques
+l’administration des contenus
+Évolutions possibles
+
+Version suivante :
+
+actualités
+agenda des dédicaces
+blog
+espace presse
+galerie photo
+témoignages de lecteurs
+critiques littéraires
+inscription à une newsletter
+intégration d’une boutique
+paiement mobile money
+commande avec livraison en Côte d’Ivoire
+espace libraires
+extraits audio
+livres numériques
+version anglaise
+calendrier des événements
+précommandes de nouveaux ouvrages
+liste d’attente pour les prochaines sorties
+Risques du projet
+
+Manque de contenu
+
+Le design perdra de sa force si les photographies, biographies et couvertures ne sont pas disponibles en bonne qualité.
+
+Solution :
+
+Préparer tous les contenus avant l’intégration finale.
+
+Mauvaise qualité des images
+
+Des images trop lourdes ralentiront le site.
+
+Solution :
+
+Utiliser des versions optimisées tout en conservant les fichiers originaux.
+
+Liens d’achat dispersés
+
+Un ouvrage peut être vendu sur plusieurs plateformes.
+
+Solution :
+
+Centraliser les liens dans une fiche unique.
+
+Site rarement mis à jour
+
+Les informations peuvent devenir obsolètes.
+
+Solution :
+
+Prévoir une administration simple et désigner une personne responsable des mises à jour.
+
+Formulaire utilisé par des robots
+
+Les formulaires publics reçoivent souvent du spam.
+
+Solution :
+
+Ajouter une protection invisible, une limitation des envois et une validation serveur.
+
+Définition finale du produit
+
+Le résultat attendu est un site one page premium, rapide, éditorial et entièrement responsive qui présente Aminata Koné comme une auteure ivoirienne de fiction crédible, moderne et accessible.
+
+Le design doit conserver la structure visuelle de la hero section de référence, avec une adaptation cohérente à son identité :
+
+photographie à gauche
+texte à droite
+logo AK au centre
+palette ivoire et noire
+grande typographie serif
+navigation simple
+ouvrages mis en avant
+prise de contact immédiate
+expérience mobile irréprochable
